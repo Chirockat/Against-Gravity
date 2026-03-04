@@ -1,5 +1,4 @@
-# To są foldery tymczasowe i generowane automatycznie przez Unity.
-# Ich zawartość waży bardzo dużo i zepsułaby repozytorium.
+
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -8,11 +7,11 @@
 /[Ll]ogs/
 /[Uu]serSettings/
 
-# Foldery z cache
+
 /[Mm]emoryCaptures/
 /[Rr]ecordings/
 
-# Ignoruj pliki konfiguracyjne edytorów kodu (Visual Studio, Rider, VS Code)
+
 *.csproj
 *.unityproj
 *.sln
@@ -28,13 +27,14 @@
 *.opendb
 *.VC.db
 
-# Pliki konfiguracyjne środowisk (np. z JetBrains Rider lub VS Code)
+
+
 .idea/
 .vs/
 .vscode/
 ExportedObj/
 
-# Pliki systemowe Windows / macOS
+
 .DS_Store
 .DS_Store?
 ._*
@@ -43,9 +43,11 @@ ExportedObj/
 ehthumbs.db
 Thumbs.db
 
-# Ignoruj pliki wygenerowane z paczek
+
 /[Aa]ssets/[Aa]ssetStoreTools*
 
-# Ignoruj crash logi
+
 sysinfo.txt
 crashlytics-build.properties
+
+.vsconfig
