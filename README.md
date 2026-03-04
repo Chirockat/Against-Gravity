@@ -1,6 +1,6 @@
 # Against Gravity
 
-Small platformer game created  part of the "Computer Game Design" course on 3rd year of IT studies, on University of Rzeszów.
+Small platformer game created during the "Computer Game Design" course on 3rd year of IT studies, on University of Rzeszów.
 
 ![Demo gry](readme_assets/gameplay_example.gif)
 
