@@ -1,0 +1,4 @@
+repository "Projekt_Gra/Projekt_Gra@7972506842031@cloud"
+  path "/"
+    br "/main"
+    co "/main"
